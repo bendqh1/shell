@@ -27,6 +27,6 @@ Legend:
 
 - TC = Turing Complete
 - NTC = Not Turing Complete
-- CTSS = Operating system; TC/NTC distinction does not apply.
+- CTSS = This is the name of a pioneering operating system, so the terms TC/NTC distinction does not apply.
 - Solid arrow = Major inspiration.
 - Dashed arrow = Minor inspiration.
