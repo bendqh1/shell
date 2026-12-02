@@ -101,7 +101,7 @@ For example, a background process can sometimes survive the termination of the s
 
 Question:
 
-But the classic case of terminating that process is one of these events, isn't it?
+The classic case of terminating that process is one of these events, isn't it?
 
 - Ending the Shell session.
 - Closing the terminal window.
